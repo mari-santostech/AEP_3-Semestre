@@ -7,7 +7,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // Encontra o card de doação correspondente ao botão clicado
             const cardDoacao = event.target.closest(".donation-card");
             
-            // Simula o efeito visual de remoção da fila (fade-out)
+            // Simula o efeito visual de remoção da fila
             cardDoacao.style.transition = "all 0.5s ease";
             cardDoacao.style.opacity = "0";
             cardDoacao.style.transform = "scale(0.9)";
